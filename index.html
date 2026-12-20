@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jan Prokop – strony internetowe</title>
+  <meta name="description" content="Projektuję i koduję strony wizytówki, landing page i strony firmowe. Szybkie, czytelne i dopracowane na telefonie i komputerze.">
+  <meta name="theme-color" content="#14344A">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Jan Prokop – strony internetowe">
+  <meta property="og:description" content="Strony wizytówki, landing page i strony firmowe. Od szkicu do gotowej strony.">
+  <!-- Po kupieniu domeny zmień adres w trzech liniach poniżej i w sitemap.xml oraz robots.txt -->
+  <link rel="canonical" href="https://janprokop.github.io/">
+  <meta property="og:url" content="https://janprokop.github.io/">
+  <meta property="og:image" content="https://janprokop.github.io/obrazy/podglad.png">
+  <link rel="icon" href="obrazy/znak-jp.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="obrazy/znak-jp-180.png">
+  <link rel="preload" href="czcionki/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="czcionki/plex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="czcionki/archivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="czcionki/plex-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/zmienne.css">
+  <link rel="stylesheet" href="css/strona.css">
+  <script src="js/dane.js" defer></script>
+  <script src="js/strona.js" defer></script>
+</head>
+<body>
+  <a class="pomin" href="#tresc">Przejdź do treści</a>
+
+  <header class="pasek">
+    <div class="szerokosc pasek-srodek">
+      <a class="znak" href="#gora" aria-label="Jan Prokop – początek strony"><svg class="logo" viewBox="0 4 49 51" aria-hidden="true"><path class="logo-j" pathLength="1" d="M26 4v36a11 11 0 0 1-22 0"/><path class="logo-p" pathLength="1" d="M30 8h4a11 11 0 0 1 0 22h-4"/></svg><span>Jan Prokop</span></a>
+      <time class="zegar" hidden></time>
+      <a class="zadzwon" hidden><svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg></a>
+      <button class="menu-przycisk" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Menu główne">
+        <a href="#oferta">Oferta</a>
+        <a href="#wspolpraca">Współpraca</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#o-mnie">O mnie</a>
+        <a class="menu-kontakt" href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="tresc">
+    <!-- ===== Początek ===== -->
+    <section class="poczatek" id="gora">
+      <div class="szerokosc poczatek-uklad">
+        <div class="poczatek-tekst">
+          <h1>Od szkicu do strony, którą chce się pokazać.</h1>
+          <p>Projektuję i koduję strony internetowe dla firm i osób, które chcą dobrze wyglądać w sieci. Szybkie, czytelne i dopracowane na każdym ekranie.</p>
+          <div class="przyciski">
+            <a class="przycisk" href="#kontakt">Porozmawiajmy o stronie</a>
+            <a class="przycisk przycisk-cichy" href="#oferta">Zobacz ofertę</a>
+          </div>
+        </div>
+
+        <!-- Suwak: logo JP jako rysunek konstrukcyjny i gotowe, na tle prostej strony. -->
+        <figure class="porownanie" id="porownanie">
+          <div class="okno">
+            <div class="okno-belka" aria-hidden="true"><i></i><i></i><i></i><span>Twoja strona</span></div>
+            <div class="okno-ekran">
+              <div class="makieta gotowa" aria-hidden="true">
+                <div class="m-gora"><b>Jan Prokop</b><span>Oferta</span><span>Portfolio</span><span>Kontakt</span></div>
+                <div class="m-tytul">Dobry projekt widać od razu</div>
+                <svg class="m-rysunek" viewBox="0 0 400 240" focusable="false"><g transform="translate(102 -8) scale(4)" fill="none" stroke-width="8"><path class="kreska" pathLength="1" d="M26 4v36a11 11 0 0 1-22 0" stroke="var(--granat)"/><path class="kreska kreska-p" pathLength="1" d="M30 8h4a11 11 0 0 1 0 22h-4" stroke="var(--akcent)"/></g></svg>
+                <div class="m-kafle"><div><b>Szkic</b><span>układ i wymiary</span></div><div><b>Projekt</b><span>kolory i czcionki</span></div><div><b>Kod</b><span>szybka strona</span></div></div>
+              </div>
+              <div class="makieta szkic" aria-hidden="true">
+                <div class="m-gora"><b>Jan Prokop</b><span>Oferta</span><span>Portfolio</span><span>Kontakt</span></div>
+                <div class="m-tytul">Dobry projekt widać od razu</div>
+                <svg class="m-rysunek" viewBox="0 0 400 240" focusable="false"><g class="m-osie"><path d="M162 80v144M90 152h144M238 -4v144M166 68h144M62 8h260M62 212h170" stroke-dasharray="8 3 2 3"/><circle class="cyrkiel" cx="162" cy="152" r="60"/><circle class="cyrkiel" cx="162" cy="152" r="28"/><circle class="cyrkiel" cx="238" cy="68" r="60"/><circle class="cyrkiel" cx="238" cy="68" r="28"/></g><g transform="translate(102 -8) scale(4)" fill="none" stroke="#DCEAF2" stroke-width="0.55" stroke-linejoin="round"><path class="kreska" pathLength="1" d="M30 4V40a15 15 0 0 1-30 0h8a7 7 0 0 0 14 0V4Z"/><path class="kreska kreska-p" pathLength="1" d="M30 4h4a15 15 0 0 1 0 30h-4v-8h4a7 7 0 0 0 0-14h-4Z"/></g><g class="m-wymiary"><path d="M54 8v204M102 218v20M298 144v94M102 232h196M162 152 92 186H70M238 68l66-38h24"/><path d="m50 12 8-8M50 216l8-8M98 236l8-8M294 236l8-8"/><text x="48" y="112" text-anchor="middle" transform="rotate(-90 48 112)">204</text><text x="146" y="228" text-anchor="middle">196</text><text x="68" y="181">R 60</text><text x="306" y="25">R 60</text></g></svg>
+                <div class="m-kafle"><div><b>Szkic</b><span>układ i wymiary</span></div><div><b>Projekt</b><span>kolory i czcionki</span></div><div><b>Kod</b><span>szybka strona</span></div></div>
+              </div>
+              <div class="uchwyt" aria-hidden="true"><span><svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 7-5 5 5 5" /><path d="m15 7 5 5-5 5" /></svg></span></div>
+              <input class="suwak" type="range" min="0" max="100" value="46" aria-label="Przesuń, aby porównać szkic z gotową stroną">
+            </div>
+          </div>
+          <figcaption><span>Szkic</span><span>Gotowa strona</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Oferta ===== -->
+    <section class="sekcja" id="oferta">
+      <div class="szerokosc">
+        <div class="naglowek">
+          <h2>W czym mogę pomóc</h2>
+          <p>Wybierz to, co najbliższe Twojej sytuacji. Szczegóły ustalimy w rozmowie.</p>
+        </div>
+        <ul class="oferta">
+          <li><a href="#kontakt" data-temat="Strona wizytówka"><svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 19a4 4 0 0 0-8 0" /><path d="M16 10h2" /><path d="M16 14h2" /><circle cx="9" cy="12" r="3" /><rect x="2" y="5" width="20" height="14" rx="2" /></svg><h3>Strona wizytówka</h3><p>Kim jesteś, co robisz i jak się z Tobą skontaktować. Jedna strona, na której wszystko widać od razu.</p><ul><li>wszystko na jednej stronie</li><li>telefon i e-mail pod jednym kliknięciem</li><li>mapa i godziny otwarcia</li></ul><svg class="ikona strzalka" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a></li>
+          <li><a href="#kontakt" data-temat="Landing page"><svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg><h3>Landing page</h3><p>Strona jednej usługi, produktu albo wydarzenia. Prowadzi do jednego celu: telefonu, zapisu lub zamówienia.</p><ul><li>jeden jasny cel</li><li>formularz lub przycisk kontaktu</li><li>układ pod kampanię reklamową</li></ul><svg class="ikona strzalka" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a></li>
+          <li><a href="#kontakt" data-temat="Strona firmowa"><svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg><h3>Strona firmowa</h3><p>Oferta, realizacje, zespół i kontakt. Ułożone tak, żeby klient szybko znalazł to, po co przyszedł.</p><ul><li>osobne strony usług</li><li>galeria realizacji</li><li>miejsce na rozbudowę</li></ul><svg class="ikona strzalka" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a></li>
+          <li><a href="#kontakt" data-temat="Odświeżenie strony"><svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72" /><path d="m14 7 3 3" /><path d="M5 6v4" /><path d="M19 14v4" /><path d="M10 2v2" /><path d="M7 8H3" /><path d="M21 16h-4" /><path d="M11 3H9" /></svg><h3>Odświeżenie strony</h3><p>Masz stronę, ale jest wolna, przestarzała albo źle działa na telefonie? Można ją zaprojektować od nowa.</p><ul><li>przegląd obecnej strony</li><li>nowy wygląd i porządek w treści</li><li>szybsze wczytywanie</li></ul><svg class="ikona strzalka" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Współpraca ===== -->
+    <section class="sekcja sekcja-mgla" id="wspolpraca">
+      <div class="szerokosc wspolpraca">
+        <div class="naglowek">
+          <h2>Jak wygląda współpraca</h2>
+          <p>Cztery kroki. Na każdym wiesz, co się dzieje i co będzie dalej.</p>
+        </div>
+        <ol class="kroki">
+          <li><h3>Rozmowa</h3><p>Opowiadasz o firmie i o tym, po co Ci strona. Ustalamy zakres, termin i cenę.</p></li>
+          <li><h3>Szkic i projekt</h3><p>Najpierw układ, potem kolory, czcionki i zdjęcia. To najlepszy moment na poprawki, bo nic nie jest jeszcze zakodowane.</p></li>
+          <li><h3>Kodowanie i testy</h3><p>Strona powstaje i jest sprawdzana na telefonie, tablecie i komputerze, w różnych przeglądarkach.</p></li>
+          <li><h3>Publikacja</h3><p>Strona trafia pod Twój adres. Dostajesz krótką instrukcję, jak ją zmieniać i o co dbać.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Szybkość: liczby z tej strony, zmierzone w przeglądarce odwiedzającego (js/strona.js) ===== -->
+    <section class="sekcja standardy">
+      <div class="szerokosc standardy-uklad">
+        <div class="pomiar">
+          <h2>Szybkość widać od razu</h2>
+          <p id="pomiar-opis">Nikt nie lubi czekać, dlatego strony mają być lekkie i bez zbędnych dodatków.</p>
+          <dl id="pomiar" hidden>
+            <div><dt>tyle ładowała się ta strona</dt><dd id="pomiar-czas"></dd></div>
+            <div><dt>tyle waży w całości</dt><dd id="pomiar-waga"></dd></div>
+          </dl>
+        </div>
+        <ul class="lista-standardow">
+          <li><svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /><path d="M12 18h.01" /></svg><div><h3>Telefon na równi z komputerem</h3><p>Układ projektuję dla małego i dużego ekranu, a nie tylko pomniejszam.</p></div></li>
+          <li><svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg><div><h3>Czytelna dla każdego</h3><p>Dobry kontrast, obsługa z klawiatury i opisy dla czytników ekranu.</p></div></li>
+          <li><svg class="ikona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg><div><h3>Gotowa dla wyszukiwarek</h3><p>Porządne nagłówki, opisy i podgląd linku w wiadomościach.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Portfolio: karty powstają z listy w js/dane.js ===== -->
+    <section class="sekcja" id="portfolio">
+      <div class="szerokosc">
+        <div class="naglowek">
+          <h2>Portfolio</h2>
+          <p id="portfolio-opis">Pierwsze realizacje pojawią się tutaj wkrótce.</p>
+        </div>
+        <div class="prace" id="prace">
+          <a class="praca-pusta" href="#kontakt" data-temat="Strona wizytówka"><svg viewBox="0 0 320 200" aria-hidden="true"><rect x="24" y="24" width="60" height="10" rx="5"/><rect x="24" y="62" width="150" height="16" rx="4"/><rect x="24" y="86" width="110" height="16" rx="4"/><rect x="24" y="122" width="70" height="22" rx="11"/><rect x="200" y="50" width="96" height="104" rx="8"/></svg><h3>Strona wizytówka</h3><p>Wkrótce</p></a>
+          <a class="praca-pusta" href="#kontakt" data-temat="Landing page"><svg viewBox="0 0 320 200" aria-hidden="true"><rect x="110" y="30" width="100" height="14" rx="4"/><rect x="80" y="54" width="160" height="10" rx="5"/><rect x="125" y="78" width="70" height="20" rx="10"/><rect x="24" y="122" width="82" height="54" rx="8"/><rect x="119" y="122" width="82" height="54" rx="8"/><rect x="214" y="122" width="82" height="54" rx="8"/></svg><h3>Landing page</h3><p>Wkrótce</p></a>
+          <a class="praca-pusta" href="#kontakt" data-temat="Strona firmowa"><svg viewBox="0 0 320 200" aria-hidden="true"><rect x="24" y="24" width="272" height="72" rx="8"/><rect x="24" y="112" width="120" height="12" rx="4"/><rect x="24" y="134" width="90" height="8" rx="4"/><rect x="24" y="150" width="104" height="8" rx="4"/><rect x="176" y="112" width="120" height="64" rx="8"/></svg><h3>Strona firmowa</h3><p>Wkrótce</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== O mnie ===== -->
+    <section class="sekcja sekcja-mgla" id="o-mnie">
+      <div class="szerokosc o-mnie">
+        <!-- Rysunek techniczny strony: komputer i telefon z wymiarami w pikselach -->
+        <svg class="rysunek" viewBox="0 13 440 440" aria-hidden="true">
+          <g class="r-linia"><rect x="44" y="92" width="316" height="218" rx="8"/><path d="M44 118h316"/><rect x="66" y="142" width="128" height="18" rx="3"/><rect x="66" y="168" width="94" height="18" rx="3"/><path d="M66 204h112M66 216h86"/><rect x="214" y="142" width="124" height="84" rx="4"/><path d="m214 142 124 84M338 142l-124 84"/><rect x="66" y="250" width="80" height="38" rx="4"/><rect x="162" y="250" width="80" height="38" rx="4"/></g>
+          <g class="r-telefon"><rect x="284" y="196" width="104" height="194" rx="14"/><path d="M300 224h44M300 236h32"/><rect x="300" y="250" width="72" height="50" rx="4"/><path d="m300 250 72 50M372 250l-72 50M300 320h72M300 332h54"/></g>
+          <rect class="r-akcent" x="300" y="350" width="72" height="22" rx="11"/>
+          <g class="r-wymiar"><path d="M44 84V54M360 84V54M44 62h316M284 398v24M388 398v24M284 414h104"/><path d="m38 68 12-12M354 68l12-12M278 420l12-12M382 420l12-12"/></g>
+          <g class="r-liczby"><text x="202" y="50">1440</text><text x="336" y="436">390</text></g>
+        </svg>
+        <div>
+          <h2>Inżynier od stron internetowych</h2>
+          <p class="wstep">Nazywam się Jan Prokop. Jestem inżynierem i robię strony, które dobrze wyglądają i po prostu działają.</p>
+          <p>Mam doświadczenie w projektowaniu i kodowaniu stron, od pierwszego szkicu po gotową witrynę. Inżynierskie podejście bardzo się tu przydaje: najpierw dobry plan, potem solidne wykonanie, a na końcu sprawdzenie każdego szczegółu.</p>
+          <p>Lubię prostotę. Na stronie zostaje to, co ważne, a reszta nie przeszkadza. Pracujesz bezpośrednio ze mną, bez pośredników i bez żargonu.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Pytania ===== -->
+    <section class="sekcja pytania" id="pytania">
+      <div class="szerokosc pytania-uklad">
+        <h2>Częste pytania</h2>
+        <div>
+          <details open><summary>Ile kosztuje strona?</summary><p>To zależy od zakresu: liczby podstron, zdjęć i dodatków. Cenę poznajesz po pierwszej rozmowie, zanim cokolwiek się zacznie.</p></details>
+          <details><summary>Ile to trwa?</summary><p>Prosta wizytówka powstaje szybciej niż duża strona firmowa. Termin ustalamy razem na początku, a najwięcej zależy od tego, kiedy gotowe są teksty i zdjęcia.</p></details>
+          <details><summary>Co muszę przygotować?</summary><p>Na start wystarczy kilka zdań o tym, czym się zajmujesz. Przydadzą się też logo, zdjęcia i przykłady stron, które Ci się podobają.</p></details>
+          <details><summary>Czy stronę da się później zmieniać?</summary><p>Tak. Po publikacji dostajesz krótką instrukcję, jak zmienić najważniejsze rzeczy, np. telefon albo opis oferty.</p></details>
+          <details><summary>A co z domeną i hostingiem?</summary><p>Pomagam je wybrać i podłączyć. Domena jest zarejestrowana na Ciebie, więc strona zawsze pozostaje Twoja.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Kontakt: dane i formularz działają na podstawie js/dane.js ===== -->
+    <section class="kontakt" id="kontakt">
+      <div class="szerokosc kontakt-uklad">
+        <div>
+          <h2>Masz pomysł na stronę?</h2>
+          <p>Napisz w kilku zdaniach, czym się zajmujesz i czego potrzebujesz. Nie musisz mieć wszystkiego przemyślanego.</p>
+          <div id="kontakt-dane"><p>Dane kontaktowe pojawią się tutaj wkrótce.</p></div>
+        </div>
+        <form class="formularz" id="formularz" aria-label="Formularz kontaktowy" hidden>
+          <div class="formularz-pola">
+            <label class="pole">Imię<input name="name" autocomplete="name" maxlength="80" required></label>
+            <label class="pole">E-mail<input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+            <label class="pole">Telefon <i>(nieobowiązkowo)</i><input name="phone" type="tel" autocomplete="tel" maxlength="30"></label>
+            <label class="pole">Czego dotyczy<select name="temat"><option>Strona wizytówka</option><option>Landing page</option><option>Strona firmowa</option><option>Odświeżenie strony</option><option>Coś innego</option></select></label>
+            <label class="pole pole-cale">Wiadomość<textarea name="message" maxlength="3000" required></textarea></label>
+            <input class="pulapka" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true">
+          </div>
+          <button class="przycisk" type="submit"></button>
+          <p class="wynik" role="status"></p>
+          <p id="formularz-opis"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="stopka">
+    <div class="szerokosc">
+      <span class="stopka-znak"><svg class="logo" viewBox="0 4 49 51" aria-hidden="true"><path class="logo-j" pathLength="1" d="M26 4v36a11 11 0 0 1-22 0"/><path class="logo-p" pathLength="1" d="M30 8h4a11 11 0 0 1 0 22h-4"/></svg><span>© <span id="rok">2026</span> Jan Prokop</span></span>
+      <time class="zegar" hidden></time>
+      <a href="#gora">Wróć na górę</a>
+    </div>
+  </footer>
+</body>
+</html>
